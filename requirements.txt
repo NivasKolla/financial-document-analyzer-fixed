@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn
+crewai
+langchain-openai
+langchain-community
+pypdf
+celery
+redis
